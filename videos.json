@@ -180,5 +180,31 @@
       "Reel"
     ],
     "url": "https://www.instagram.com/reel/DSqX7L0Ca7G/"
+  },
+  {
+    "id": "Ng3IHY1460M",
+    "platform": "youtube",
+    "vertical": false,
+    "title": "CHICOS VS CHICAS DECORANDO EN BROOKHAVEN 😧| PAU",
+    "channel": "PAU",
+    "channel_url": "https://www.youtube.com/@itz.paupauu",
+    "tags": [
+      "Edición",
+      "Gaming"
+    ],
+    "url": "https://www.youtube.com/watch?v=Ng3IHY1460M"
+  },
+  {
+    "id": "lCFmDnagkac",
+    "platform": "youtube",
+    "vertical": false,
+    "title": "SOBREVIVIENDO A BEARFRIENDER EN MINECRAFT ☠️",
+    "channel": "Elcotaaa",
+    "channel_url": "https://www.youtube.com/@elcotaaa",
+    "tags": [
+      "Edición",
+      "Gaming"
+    ],
+    "url": "https://www.youtube.com/watch?v=lCFmDnagkac"
   }
 ]
